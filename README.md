@@ -14,10 +14,9 @@ Manual screening of job candidates is inefficient and inconsistent when handling
 The dataset includes candidate attributes such as:
 - Experience (Years)
 - Education Level
-- Skills and Certifications
-- Project Exposure
+- Certifications
+- Projects Count
 - Salary Expectations
-- AI-based Resume Score
 - Recruiter Decision (Hire / Reject)
 
 ## Methodology
@@ -35,6 +34,6 @@ The dataset includes candidate attributes such as:
 - Jupyter Notebook
 
 ## Key Insights
-- Experience, skills, and resume score were strong predictors of hiring decisions
+- Experience, Certifications, and Projects count were strong predictors of hiring decisions
 - Random Forest handled non-linear relationships and data variability effectively
 - Ensemble learning outperformed single-rule approaches in recruitment scenarios
