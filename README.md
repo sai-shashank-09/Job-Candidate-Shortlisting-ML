@@ -13,7 +13,6 @@ https://job-candidate-shortlisting-ml-i4jvathxwybwvvacckntnf.streamlit.app/
 - Preprocess and encode candidate attributes
 - Build and evaluate a Random Forest classification model
 - Interpret feature importance for decision transparency
-- 
 
 ## Dataset Overview
 The dataset includes candidate attributes such as:
